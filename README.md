@@ -40,9 +40,9 @@ Create a `spora.toml` file in the project root.
 
 ```toml
 [project]
-name = “my-awesome-app”
-lang = “java”
+name = "my-awesome-app"
+lang = "java"
 [runtime]
-vendor = “temurin”
-version = “21”
+vendor = "temurin"
+version = "21"
 ```
