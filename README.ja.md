@@ -1,9 +1,9 @@
 # Spora 🌿
 
-![SporaLogo](https://github.com/Korphere/Spora/blob/main/resources/logo.png "SporaLogo")
+![SporaLogo](https://github.com/KoHaRxnP/Spora/blob/main/resources/logo.png "SporaLogo")
 
 [![License: MIT/Apache-2.0](https://img.shields.io/badge/license-MIT%2FApache--2.0-blue.svg)](LICENSE-MIT)
-[![Version](https://img.shields.io/github/v/release/Korphere/Spora)](https://github.com/Korphere/Spora/releases)
+[![Version](https://img.shields.io/github/v/release/KoHaRxnP/Spora)](https://github.com/KoHaRxnP/Spora/releases)
 [![Rust](https://img.shields.io/badge/rust-2021-orange.svg)](https://www.rust-lang.org/)
 
 **Spora** (スポラ) は、JVM言語を用いるプロジェクトのための、軽量なツールチェーンマネージャー兼ビルドツールです。
@@ -20,18 +20,18 @@
 
 ### バイナリをダウンロードして配置する
 
-[Releases](https://github.com/Korphere/Spora/releases) からお使いのOSに合ったバイナリをダウンロードし、パスの通った場所に配置してください。
+[Releases](https://github.com/KoHaRxnP/Spora/releases) からお使いのOSに合ったバイナリをダウンロードし、パスの通った場所に配置してください。
 
 ### curlでインストールする
 
 ```shell
-curl --proto '=https' --tlsv1.2 -LsSf https://github.com/Korphere/Spora/releases/download/<version>/spora-installer.sh | sh
+curl --proto '=https' --tlsv1.2 -LsSf https://github.com/KoHaRxnP/Spora/releases/download/<version>/spora-installer.sh | sh
 ```
 
 ### PowerShellでインストールする
 
 ```powershell
-powershell -ExecutionPolicy Bypass -c "irm https://github.com/Korphere/Spora/releases/download/<version>/spora-installer.ps1 | iex"
+powershell -ExecutionPolicy Bypass -c "irm https://github.com/KoHaRxnP/Spora/releases/download/<version>/spora-installer.ps1 | iex"
 ```
 
 ## 📦 使い方

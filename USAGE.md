@@ -38,6 +38,8 @@ Build (if necessary) and execute your application or plugin.
 
 ## Example: Start a new project and run it immediately
 
+```sh
 spora init
 spora bloom
 spora run
+```
